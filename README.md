@@ -7,5 +7,9 @@ This is a simple README file.
 <<<<<<< HEAD
 this is not much troble.
 =======
-This is bound to cause trouble.
+this is something good
 >>>>>>> very-bad
+
+
+
+HII
